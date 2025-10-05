@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GeneXis Explorer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1>🧬 GeneXis Explorer</h1>
+    <p>Exploring the future of life beyond Earth</p>
+    <a href="#about" class="btn">Learn More ↓</a>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <h2>About GeneXis Explorer</h2>
+    <p>
+      GeneXis Explorer is an interactive web platform designed to visualize 
+      and simplify NASA’s space biology data. We aim to help researchers, students, 
+      and enthusiasts explore how living organisms adapt in space environments.
+    </p>
+  </section>
+
+  <!-- EXPERIMENT SECTION -->
+  <section id="experiments">
+    <h2>🔍 Explore Experiments</h2>
+    <input id="searchBox" type="text" placeholder="Search experiments..." />
+    <div id="results"></div>
+  </section>
+
+  <!-- NASA MISSION HIGHLIGHTS -->
+  <section id="missions">
+    <h2>🚀 NASA Mission Highlights</h2>
+    <div class="mission-grid">
+      <div class="mission-card">
+        <h3>ISS Plant Growth</h3>
+        <p>Studying how plants adapt to microgravity aboard the International Space Station.</p>
+      </div>
+      <div class="mission-card">
+        <h3>Artemis Bio Mission</h3>
+        <p>Upcoming Artemis missions will test how life responds to lunar conditions.</p>
+      </div>
+      <div class="mission-card">
+        <h3>Microbial Studies</h3>
+        <p>NASA investigates how microbes mutate in radiation-rich environments.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DATA VISUALIZATION SECTION -->
+  <section id="visualization">
+    <h2>📊 Space Biology Data Visualization</h2>
+    <p>Explore the number of experiments conducted per year.</p>
+    <canvas id="bioChart" width="400" height="200"></canvas>
+  </section>
+
+  <!-- TEAM SECTION -->
+  <section id="team">
+    <h2>👥Team : AstroSoma</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <h3>Lakshmy Devi M</h3>
+        <p>Frontend Developer & UI Designer</p>
+      </div>
+      <div class="team-card">
+        <h3>Athira P B</h3>
+        <p>Backend Developer & Data Handler</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <h2>📫 Contact Us</h2>
+    <p>Have ideas or feedback? Reach out to us at:</p>
+    <a href="mailto:astrosoma@gmail.com" class="btn">astrosoma@gmail.com</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Team AstroSoma | NASA Space Apps Challenge 🚀</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

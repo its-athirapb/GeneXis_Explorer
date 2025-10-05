@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "title": "Plant Growth in Microgravity",
+    "organism": "Arabidopsis thaliana",
+    "year": 2021,
+    "description": "Study of plant root growth and adaptation in microgravity aboard the ISS."
+  },
+  {
+    "id": 2,
+    "title": "Microbial Resistance in Space",
+    "organism": "E. coli",
+    "year": 2020,
+    "description": "Observation of genetic mutations in bacteria exposed to radiation and low gravity."
+  },
+  {
+    "id": 3,
+    "title": "Human Cell Regeneration Study",
+    "organism": "Human muscle cells",
+    "year": 2022,
+    "description": "Analysis of muscle atrophy and recovery in astronauts."
+  },
+  {
+    "id": 4,
+    "title": "Algae Oxygen Production",
+    "organism": "Chlorella vulgaris",
+    "year": 2019,
+    "description": "Testing algae-based oxygen generation systems as part of closed-loop life support."
+  },
+  {
+    "id": 5,
+    "title": "Immune Response in Space",
+    "organism": "Human white blood cells",
+    "year": 2021,
+    "description": "Examining how microgravity alters immune system activity and resistance to infection."
+  },
+  {
+    "id": 6,
+    "title": "DNA Repair Mechanisms",
+    "organism": "Saccharomyces cerevisiae",
+    "year": 2018,
+    "description": "Studying yeast cells to understand how DNA repairs itself after cosmic radiation damage."
+  },
+  {
+    "id": 7,
+    "title": "Space Bone Density Loss",
+    "organism": "Human osteoblast cells",
+    "year": 2022,
+    "description": "Investigating bone density reduction and potential treatments for astronauts."
+  },
+  {
+    "id": 8,
+    "title": "Photosynthesis in Orbit",
+    "organism": "Spinach leaves",
+    "year": 2020,
+    "description": "Studying photosynthesis efficiency under altered light and gravity conditions."
+  },
+  {
+    "id": 9,
+    "title": "Bacterial Biofilm Formation",
+    "organism": "Pseudomonas aeruginosa",
+    "year": 2019,
+    "description": "Understanding how harmful bacterial biofilms develop on spacecraft surfaces."
+  },
+  {
+    "id": 10,
+    "title": "Insect Development in Microgravity",
+    "organism": "Fruit flies (Drosophila melanogaster)",
+    "year": 2017,
+    "description": "Exploring the effects of space conditions on insect growth and reproduction."
+  },
+  {
+    "id": 11,
+    "title": "Stem Cell Behavior in Space",
+    "organism": "Human stem cells",
+    "year": 2023,
+    "description": "Testing how stem cells grow and differentiate in microgravity for regenerative medicine."
+  },
+  {
+    "id": 12,
+    "title": "Bacterial Antibiotic Resistance",
+    "organism": "Staphylococcus aureus",
+    "year": 2021,
+    "description": "Researching whether bacteria evolve stronger resistance to antibiotics in space."
+  },
+  {
+    "id": 13,
+    "title": "Protein Crystal Growth",
+    "organism": "Human insulin proteins",
+    "year": 2019,
+    "description": "Growing protein crystals in microgravity to improve drug design and treatments."
+  }
+]
